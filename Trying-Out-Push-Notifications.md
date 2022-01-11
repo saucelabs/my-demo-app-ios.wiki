@@ -52,7 +52,7 @@ Before clicking send, either quit, or close the App from your device.
 
 Click "Send", and you should reveice a notification as follows
 
-[[images/push-notifications/07.png]]
+[[images/push-notifications/07.jpg]]
 
 ## Sending Notifications From Your Server
 
